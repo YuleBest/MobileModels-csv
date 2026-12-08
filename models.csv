@@ -2280,7 +2280,7 @@ MTN-AN00,mob,honor,荣耀,,,荣耀 X70,
 MTN-AN80,mob,honor,荣耀,,,荣耀 X70,12GB+512GB
 MTN-AN00,mob,honor,荣耀,,,荣耀 X70 Pro Max,
 ABR-AN00,mob,honor,荣耀,,Amber,荣耀 X70i,
-BSN-AN00,mob,honor,荣耀,,,荣耀 X80 Pro Max,
+BSN-AN00,mob,honor,荣耀,,Borson,荣耀 X80 Pro Max,
 LNA-AN00,mob,honor,荣耀,,Luna,荣耀 X80i,
 JMM-AL00,mob,honor,荣耀,,Jimmy,荣耀 V9 Play,全网通标配版
 JMM-AL10,mob,honor,荣耀,,Jimmy,荣耀 V9 Play,全网通高配版
@@ -2996,7 +2996,7 @@ BRC-NX1,mob,honor,HONOR,,Bruce,HONOR X9c Smart,
 MTN-NX1,mob,honor,HONOR,,,HONOR X9d,
 MTN-NX1,mob,honor,HONOR,,,HONOR X9e s,
 MTN-NX3,mob,honor,HONOR,,,HONOR X9e s,
-BSN-NX1,mob,honor,HONOR,,,HONOR X9e Pro,
+BSN-NX1,mob,honor,HONOR,,Borson,HONOR X9e Pro,
 MTN-NX1,mob,honor,HONOR,,,HONOR Turbo,
 GFY-LX3,mob,honor,HONOR,,Goofy,HONOR Play9A,
 NIC-LX3P,mob,honor,HONOR,,Nick,HONOR Play9C,
@@ -3147,7 +3147,7 @@ GRL-AL20,mob,huawei,华为,,Greenlan,HUAWEI Mate XTs 非凡大师,
 DEL-AL10,mob,huawei,华为,,Delphi,HUAWEI Mate X7,
 DEL-AL20,mob,huawei,华为,,Delphi,HUAWEI Mate X7,典藏版
 LAP-AL10,mob,huawei,华为,,Laptua,HUAWEI Mate XT 2 非凡大师,
-SKY-AL00,mob,huawei,华为,,,HUAWEI Mate X8,
+SKY-AL00,mob,huawei,华为,,Skyrim,HUAWEI Mate X8,
 HUAWEI U9200,mob,huawei,华为,,,华为 Ascend P1,
 HUAWEI U9200E,mob,huawei,华为,,,华为 Ascend P1,XL
 HUAWEI U9200S,mob,huawei,华为,,,华为 Ascend P1,S
@@ -3425,8 +3425,8 @@ WKG-TN00,mob,huawei,华为,,Wukong,华为畅享 20,5G 移动版
 FRL-AN00a,mob,huawei,华为,,Franklin,华为畅享 20 Plus,5G 全网通版
 FRL-TN00,mob,huawei,华为,,Franklin,华为畅享 20 Plus,5G 移动版
 PPA-AL20,mob,huawei,华为,,Peppa,华为畅享 20 SE,
-MLD-AL00,mob,huawei,华为,,,华为畅享 20e,麒麟 710A
-MLD-AL10,mob,huawei,华为,,,华为畅享 20e,Helio P35
+MLD-AL00,mob,huawei,华为,,Merida,华为畅享 20e,麒麟 710A
+MLD-AL10,mob,huawei,华为,,Merida,华为畅享 20e,Helio P35
 MGA-AL00,mob,huawei,华为,,Mega,华为畅享 50,
 CTR-AL00,mob,huawei,华为,,Cartier,华为畅享 50 Pro,
 EVE-AL00,mob,huawei,华为,,Eevee,华为畅享 50z,
@@ -3446,12 +3446,12 @@ JUY-AL80,mob,huawei,华为,,Judy,华为畅享 90,
 JUY-AL50,mob,huawei,华为,,Judy,华为畅享 90 Plus,
 JUY-AL50,mob,huawei,华为,,Judy,华为畅享 90m Plus,
 CHZ-AL00,mob,huawei,华为,,Chenzhen,华为畅享 90 Pro Max,
-JAL-AL90,mob,huawei,华为,,,华为畅享 100,
-JAL-AL90,mob,huawei,华为,,,华为畅享 100m,
+JAL-AL90,mob,huawei,华为,,JudyAL,华为畅享 100,
+JAL-AL90,mob,huawei,华为,,JudyAL,华为畅享 100m,
 CHZ-AL60,mob,huawei,华为,,Chenzhen,华为畅享 100 Pro,
 YEW-AL80,mob,huawei,华为,,Yewen,华为畅享 100 Pro Max,麒麟 8020A
 YEW-AL90,mob,huawei,华为,,Yewen,华为畅享 100 Pro Max,麒麟 8020
-ACO-AL00,mob,huawei,华为,,,OSTA O1 Pro,
+ACO-AL00,mob,huawei,华为,,Volcano,OSTA O1 Pro,
 S8-301W,pad,huawei,华为,,,华为 MediaPad M1,Wi-Fi 版
 S8-301U,pad,huawei,华为,,,华为 MediaPad M1,3G 版
 S8-303L,pad,huawei,华为,,,华为 MediaPad M1,LTE 版
@@ -3536,11 +3536,11 @@ BKY-W21,pad,huawei,华为,,Banksy,HUAWEI MatePad Air,12 英寸 Wi-Fi 柔光版
 LRT-W00,pad,huawei,华为,,Laurent,HUAWEI MatePad Air,12 英寸 2025 Wi-Fi 版 (8GB+256GB)
 LRT-W20,pad,huawei,华为,,Laurent,HUAWEI MatePad Air,12 英寸 2025 Wi-Fi 版
 LRT-W30,pad,huawei,华为,,Laurent,HUAWEI MatePad Air,12 英寸 2025 Wi-Fi 柔光版
-WKI-W00,pad,huawei,华为,,,HUAWEI MatePad Air,12 英寸 2026 悦享款 Wi-Fi 版
-WKI-W10,pad,huawei,华为,,,HUAWEI MatePad Air,12 英寸 2026 Wi-Fi 版
-AST-W00,pad,huawei,华为,,,HUAWEI MatePad Air Z,12 英寸 Wi-Fi 版
-AST-W10,pad,huawei,华为,,,HUAWEI MatePad Air Z,12 英寸 Wi-Fi 柔光版
-AST-W30,pad,huawei,华为,,,HUAWEI MatePad Air Z,12 英寸 悦享款 Wi-Fi 版
+WKI-W00,pad,huawei,华为,,Wooki,HUAWEI MatePad Air,12 英寸 2026 悦享款 Wi-Fi 版
+WKI-W10,pad,huawei,华为,,Wooki,HUAWEI MatePad Air,12 英寸 2026 Wi-Fi 版
+AST-W00,pad,huawei,华为,,Austen,HUAWEI MatePad Air Z,12 英寸 Wi-Fi 版
+AST-W10,pad,huawei,华为,,Austen,HUAWEI MatePad Air Z,12 英寸 Wi-Fi 柔光版
+AST-W30,pad,huawei,华为,,Austen,HUAWEI MatePad Air Z,12 英寸 悦享款 Wi-Fi 版
 BAH3-W09,pad,huawei,华为,,Bach3,HUAWEI MatePad,10.4 英寸 Wi-Fi 版 (麒麟 810)
 BAH3-W59,pad,huawei,华为,,Bach3,HUAWEI MatePad,10.4 英寸 Wi-Fi 版 (麒麟 820)
 BAH3-AL00,pad,huawei,华为,,Bach3,HUAWEI MatePad,10.4 英寸 LTE 版 (麒麟 810)
@@ -3722,8 +3722,8 @@ KLVG-16,computer,huawei,华为,,KelvinG,HUAWEI MateBook 14 2023,16GB 内存
 KLVG-32,computer,huawei,华为,,KelvinG,HUAWEI MateBook 14 2023,32GB 内存
 FLMH-16,computer,huawei,华为,,FlemingH,HUAWEI MateBook 14 酷睿 Ultra,16GB 内存
 FLMH-32,computer,huawei,华为,,FlemingH,HUAWEI MateBook 14 酷睿 Ultra,32GB 内存
-MNTXM-24A,computer,huawei,华为,,,HUAWEI MateBook 14 鸿蒙版,24GB 内存
-MNTXM-32A,computer,huawei,华为,,,HUAWEI MateBook 14 鸿蒙版,32GB 内存
+MNTXM-24A,computer,huawei,华为,,Monet,HUAWEI MateBook 14 鸿蒙版,24GB 内存
+MNTXM-32A,computer,huawei,华为,,Monet,HUAWEI MateBook 14 鸿蒙版,32GB 内存
 HKD-W58,computer,huawei,华为,,HookeD,HUAWEI MateBook 14s,i5 (8GB+512GB)
 HKD-W56,computer,huawei,华为,,HookeD,HUAWEI MateBook 14s,i5 (16GB+512GB)
 HKD-W76,computer,huawei,华为,,HookeD,HUAWEI MateBook 14s,i7 (16GB+512GB/1TB)
@@ -4283,7 +4283,7 @@ ALT-L29,mob,huawei,HUAWEI,,Alta,HUAWEI Mate X3,
 ICL-LX9,mob,huawei,HUAWEI,,Iceland,HUAWEI Mate X6,
 DEL-LX9,mob,huawei,HUAWEI,,Delphi,HUAWEI Mate X7,
 GRL-LX9,mob,huawei,HUAWEI,,Greenlan,HUAWEI Mate XT ULTIMATE DESIGN,
-P6-U06,mob,huawei,HUAWEI,,,HUAWEI Ascend P6,Single SIM
+P6-U06,mob,huawei,HUAWEI,,Edge,HUAWEI Ascend P6,Single SIM
 P7-L10,mob,huawei,HUAWEI,,Sophia,HUAWEI Ascend P7,
 P7-L11,mob,huawei,HUAWEI,,Sophia,HUAWEI Ascend P7,
 P7-L12,mob,huawei,HUAWEI,,Sophia,HUAWEI Ascend P7,
@@ -4366,6 +4366,7 @@ LMR-LX9,mob,huawei,HUAWEI,,Lamarr,HUAWEI Pura 80 Pro,
 LMU-LX9,mob,huawei,HUAWEI,,LamarrU,HUAWEI Pura 80 Ultra,
 MLN-LX9,mob,huawei,HUAWEI,,Malena,HUAWEI Pura 90s Pro,
 SCA-LX9,mob,huawei,HUAWEI,,Sicilia,HUAWEI Pura 90s Pro Max,
+HOP-LX9,mob,huawei,HUAWEI,,Hope,HUAWEI Pura X Max,
 FIG-LA1,mob,huawei,HUAWEI,,Figo,HUAWEI P smart,
 FIG-LX1,mob,huawei,HUAWEI,,Figo,HUAWEI P smart,
 FIG-LX2,mob,huawei,HUAWEI,,Figo,HUAWEI P smart,
@@ -4591,7 +4592,7 @@ DBY2-W09,pad,huawei,HUAWEI,,Debussy2,HUAWEI MatePad Air,Wi-Fi
 DBY2-L09,pad,huawei,HUAWEI,,Debussy2,HUAWEI MatePad Air,LTE
 BKY-W09,pad,huawei,HUAWEI,,Banksy,HUAWEI MatePad 12 X,Wi-Fi
 LRT-W09,pad,huawei,HUAWEI,,Laurent,HUAWEI MatePad 12 X,2025 Wi-Fi
-WKI-W09,pad,huawei,HUAWEI,,,HUAWEI MatePad Air 2026,Wi-Fi
+WKI-W09,pad,huawei,HUAWEI,,Wooki,HUAWEI MatePad Air 2026,Wi-Fi
 MRX-W09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi
 MRX-W29,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi
 MRX-AL09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 LTE
@@ -5527,10 +5528,14 @@ L55RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,55 2026
 L65RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,65 2026
 L70RB-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2026,70 2026
 L75RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,75 2026
+L55RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,55 2027
 L55RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,55 2027 优选版
+L65RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,65 2027
 L65RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,65 2027 优选版
+L75RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,75 2027
 L75RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,75 2027 优选版
 L85RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,85 2027 优选版
+L100RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,100 2027 优选版
 L50M5-RK,tv,mitv,小米,,,Redmi 智能电视 X,50 (2020)
 L55M5-RK,tv,mitv,小米,,,Redmi 智能电视 X,55 (2020)
 L65M5-RK,tv,mitv,小米,,,Redmi 智能电视 X,65 (2020)
@@ -5584,6 +5589,8 @@ L85RC-MAXE,tv,mitv,小米,,,REDMI 电视 MAX 2026,85 一级能效版
 L85RC-AP,tv,mitv,小米,,,REDMI 电视 MAX 2026,85 2026
 L100RC-MAXE,tv,mitv,小米,,,REDMI 电视 MAX 2026,100 一级能效版
 L100RC-AP,tv,mitv,小米,,,REDMI 电视 MAX 2026,100 2026
+L85RD-AP,tv,mitv,小米,,,REDMI 电视 MAX 2027,85 2027
+L100RD-AP,tv,mitv,小米,,,REDMI 电视 MAX 2027,100 2027
 P27UDA-RGP,tv,mitv,小米,,,REDMI 显示器 G Pro 27U,
 P27UEA-RGP,tv,mitv,小米,,,REDMI 显示器 G Pro 27U 2026,
 P32UEA-RGP,tv,mitv,小米,,,REDMI 显示器 G Pro 32U 2026,
@@ -9892,8 +9899,10 @@ V2507A,mob,vivo,vivo,,PD2507,iQOO Z10 Turbo+,
 V2445A,mob,vivo,vivo,,PD2445,iQOO Z10x,
 V2536A,mob,vivo,vivo,,PD2536,iQOO Z11 Turbo,
 V2551A,mob,vivo,vivo,,PD2551,iQOO Z11,
+V2551A,mob,vivo,vivo,,PD2551,iQOO Z11 活力版,
 V2532A,mob,vivo,vivo,,PD2532,iQOO Z11x,
 V2559UA,mob,vivo,vivo,,PD2559,iQOO Z11i,
+V2559UA,mob,vivo,vivo,,PD2559,iQOO Z11i m 版,
 V2603A,mob,vivo,vivo,,PD2603,iQOO Z11S,
 V2023A,mob,vivo,vivo,,PD2023,iQOO U1,
 V2065A,mob,vivo,vivo,,PD2065,iQOO U1x,
@@ -10144,6 +10153,7 @@ V2565,mob,vivo,vivo,,PD2541F,Y05,
 V2606,mob,vivo,vivo,,PD2577F,Y05e,
 V2556,mob,vivo,vivo,,PD2541F,Y05i,
 V2650,mob,vivo,vivo,,PD2541F,Y05i,
+V2668,mob,vivo,vivo,,PD2541F,Y05s,
 V2575,mob,vivo,vivo,,PD2542F,Y11 5G,
 V2028,mob,vivo,vivo,,PD2042F,Y11s,
 V2669,mob,vivo,vivo,,PD2542F,Y11s 5G,
@@ -10328,6 +10338,7 @@ I2220,mob,vivo,vivo,,PD2307F,iQOO 12,
 I2401,mob,vivo,vivo,,PD2408F,iQOO 13,
 I2501,mob,vivo,vivo,,PD2505F,iQOO 15,
 I2508,mob,vivo,vivo,,PD2536F,iQOO 15R,
+I2606,mob,vivo,vivo,,,iQOO 16s,
 I2202,mob,vivo,vivo,,PD2199F,iQOO Neo6,
 I2214,mob,vivo,vivo,,PD2238F,iQOO Neo7,
 I2217,mob,vivo,vivo,,PD2232F,iQOO Neo7 Pro,
@@ -10362,14 +10373,16 @@ I2505,mob,vivo,vivo,,PD2512F,iQOO Z10R 5G,Global
 I2512,mob,vivo,vivo,,PD2553F,iQOO Z11 5G,
 I2507,mob,vivo,vivo,,PD2532F,iQOO Z11x 5G,
 I2605,mob,vivo,vivo,,PD2532F,iQOO Z11xa 5G,
-I2510,mob,vivo,vivo,,PD2542F,iQOO Z11 Lite 5G,
+I2510,mob,vivo,vivo,,PD2542F,iQOO Z11 Lite 44W 5G,
 I2515,mob,vivo,vivo,,PD2542F,iQOO Z11 Lite 44W 5G,
+I2516,mob,vivo,vivo,,PD2542F,iQOO Z12 Lite 5G,
 J2505,mob,vivo,vivo,,PD2527F,JOVI X300 FE,
 J2510,mob,vivo,vivo,,PD2547F,JOVI X300 Ultra,
 V2427,mob,vivo,vivo,,PD2437F,JOVI V50,
 V2440,mob,vivo,vivo,,PD2447F,JOVI V50 Lite 5G,
 J2507,mob,vivo,vivo,,PD2529F,JOVI V70 5G,
 J2607,mob,vivo,vivo,,PD2620F,JOVI V80,
+J2612,mob,vivo,vivo,,,JOVI V80 FE,
 J2502,mob,vivo,vivo,,PD2512F,JOVI T1 5G,
 V2425,mob,vivo,vivo,,PD2420F,JOVI Y19s,
 V2454,mob,vivo,vivo,,PD2420F,JOVI Y19s,
