@@ -4593,6 +4593,7 @@ DBY2-L09,pad,huawei,HUAWEI,,Debussy2,HUAWEI MatePad Air,LTE
 BKY-W09,pad,huawei,HUAWEI,,Banksy,HUAWEI MatePad 12 X,Wi-Fi
 LRT-W09,pad,huawei,HUAWEI,,Laurent,HUAWEI MatePad 12 X,2025 Wi-Fi
 WKI-W09,pad,huawei,HUAWEI,,Wooki,HUAWEI MatePad Air 2026,Wi-Fi
+AST-W09,pad,huawei,HUAWEI,,Austen,HUAWEI MatePad Air Z,Wi-Fi
 MRX-W09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi
 MRX-W29,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi
 MRX-AL09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 LTE
@@ -10443,8 +10444,10 @@ M2320W1,watch,xiaomi,小米,M61C,axolotlaxie,Xiaomi Watch 2,
 M2234W1,watch,xiaomi,小米,M61,axolotl,Xiaomi Watch 2 Pro,蓝牙版
 M2233W1,watch,xiaomi,小米,M61,axolotlte,Xiaomi Watch 2 Pro,LTE
 M2501W1,watch,xiaomi,小米,O61,grass,Xiaomi Watch 5,蓝牙版
-M2505W1,watch,xiaomi,小米,O61LTE,grasslte,Xiaomi Watch 5,LTE
+M2505W1,watch,xiaomi,小米,O61LTE,grasslte,Xiaomi Watch 5,eSIM 版
 M2501W1,watch,xiaomi,小米,O61W,blenny,Xiaomi Watch 5,国际版
+M2609W1,watch,xiaomi,小米,,,Xiaomi Watch 6,蓝牙版
+M2522W1,watch,xiaomi,小米,,,Xiaomi Watch 6,eSIM 版
 REDMIWT02,watch,xiaomi,小米,,,Mi Watch Lite,国际版
 XMWT06,watch,xiaomi,小米,,,小米手表 Color,
 XMWTCL01,watch,xiaomi,小米,,,小米手表 Color,运动版 国行版
@@ -10472,6 +10475,8 @@ M2517W1,watch,xiaomi,小米,P62,,Xiaomi Watch S5,eSIM 版
 M2606W1,watch,xiaomi,小米,Q63,,Xiaomi Watch S5 41mm,
 M2607W1,watch,xiaomi,小米,Q63,,Xiaomi Watch S5 41mm,透明版
 M2442G1,watch,xiaomi,小米,O95,,Xiaomi AI Glasses,
+M2557G1,watch,xiaomi,小米,,,Xiaomi AI Glasses Pro,大框
+M2563G1,watch,xiaomi,小米,,,Xiaomi AI Glasses Pro,小框
 HMSH01GE,band,xiaomi,小米,,,Redmi 手环,
 M2101B1,band,xiaomi,小米,K67,,Redmi Smart Band Pro,国际版
 M2225B1,band,xiaomi,小米,M69B,,Redmi 手环 2,
@@ -10726,6 +10731,8 @@ M531DA,mob,xiaomi,小米,P12A,chagall,Xiaomi 17T,国行版
 M025EC,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,国行版
 2602EPTC0G,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,国际版
 2602EPTC0R,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,日本版 (无锁)
+M261DB,mob,xiaomi,小米,Q3,venice,Xiaomi 18,国行版
+26122PN61G,mob,xiaomi,小米,Q3,venice,Xiaomi 18,国际版
 M610BB,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,国行版
 2609BPN61G,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,国际版
 2609BPN61I,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,印度版
@@ -11633,6 +11640,7 @@ M2101K9C,mob,xiaomi,小米,K9,renoir,小米 11 青春版,
 2605EPN8EC,mob,xiaomi,小米,P3S,byron,Xiaomi 17 Max,
 M531DA,mob,xiaomi,小米,P12A,chagall,Xiaomi 17T,
 M025EC,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,
+M261DB,mob,xiaomi,小米,Q3,venice,Xiaomi 18,
 M610BB,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,
 M154FF,mob,xiaomi,小米,Q2,madrid,Xiaomi 18 Pro Max,
 2608BPX34C,mob,xiaomi,小米,Q18,lhasa,Xiaomi 18 Fold,
@@ -12113,6 +12121,8 @@ M531DA,mob,xiaomi,Xiaomi,P12A,chagall,Xiaomi 17T,China
 2602EPTC0G,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,Global
 2602EPTC0R,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,Japan (SIM Free)
 M025EC,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,China
+26122PN61G,mob,xiaomi,Xiaomi,Q3,venice,Xiaomi 18,Global
+M261DB,mob,xiaomi,Xiaomi,Q3,venice,Xiaomi 18,China
 2609BPN61G,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,Global
 2609BPN61I,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,India
 M610BB,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,China
