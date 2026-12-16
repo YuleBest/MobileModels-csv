@@ -2407,7 +2407,7 @@ LOG-AN00,mob,honor,荣耀,,Logan,荣耀畅玩 70m Plus,5G
 NLA-AL00,mob,honor,荣耀,,Nala,荣耀畅玩 70C,
 LAB-AN00,mob,honor,荣耀,,Labu,荣耀畅玩 80 Plus,5G
 LOG-AN10,mob,honor,荣耀,,Logan,荣耀畅玩 80 Pro,5G
-MRK-AN00,mob,honor,荣耀,,Mark,荣耀畅玩 90 Plus,
+MRK-AN00,mob,honor,荣耀,,Mark,荣耀畅玩 90 Pro,
 S8-701w,pad,honor,荣耀,,,荣耀平板,Wi-Fi 版
 S8-701u,pad,honor,荣耀,,,荣耀平板,3G 版
 T1-821w,pad,honor,荣耀,,,荣耀平板,优享版
@@ -2487,6 +2487,7 @@ ELE2-W19,pad,honor,荣耀,,Eileen2,荣耀平板 X10 Pro,柔光版 11.5 英寸 Wi
 YAG-W09,pad,honor,荣耀,,Yaoming,荣耀平板 X10 Pro Max,13 英寸 Wi-Fi 版
 YAG-W19,pad,honor,荣耀,,Yaoming,荣耀平板 X10 Pro Max,柔光版 13 英寸 Wi-Fi 版
 ONL-W09,pad,honor,荣耀,,Oneal,荣耀平板 X10 Mini,9.7 英寸 Wi-Fi 版
+HLN-AN00,pad,honor,荣耀,,Helen,荣耀平板 X10 Note,7.5 英寸 5G 版
 ELE2-W19,pad,honor,荣耀,,Eileen2,荣耀护眼学习机 火火兔版,11.5 英寸 Wi-Fi 版
 HDN-W09,pad,honor,荣耀,,Haydn,荣耀 Waterplay,10.1 英寸 Wi-Fi 版
 HDN-L09,pad,honor,荣耀,,Haydn,荣耀 Waterplay,10.1 英寸 LTE 版
@@ -6497,6 +6498,8 @@ PYR110,mob,oneplus,一加,,lol,一加 Turbo 6X Pro,国行版
 PYB110,mob,oneplus,一加,,pokemon,一加 16,国行版
 PYF110,mob,oneplus,一加,,mario,一加 Ace 7,国行版
 PMS110,mob,oneplus,一加,,redalert,一加 Ace 7 Pro,国行版
+PYN110,mob,oneplus,一加,,,一加 Turbo 7,国行版
+PYP110,mob,oneplus,一加,,,一加 Turbo 7 Pro,国行版
 AC2001,mob,oneplus,一加,,avicii,一加 Nord,印度版
 AC2003,mob,oneplus,一加,,avicii,一加 Nord,欧洲版 / 国际版
 DN2101,mob,oneplus,一加,,denniz,一加 Nord 2,印度版
@@ -6557,6 +6560,9 @@ OPD2505,pad,oneplus,一加,,greenland-o,一加平板 Go 2,5G 国际版
 OPD2508,pad,oneplus,一加,,himalayan-o,一加平板 2 (2025),国行版
 OPD2513,pad,oneplus,一加,,iceland-o,一加平板 3 Pro,国行版
 OPD2514,pad,oneplus,一加,,iceland-o,一加平板 4,国际版
+OPD2607,pad,oneplus,一加,,,一加平板 Go 2r,Wi-Fi 印度版
+OPD2608,pad,oneplus,一加,,,一加平板 Go 2r,LTE 印度版
+OPD2621,pad,oneplus,一加,,,一加平板 Go 2r,Lite Edition 印度版
 W101IN,band,oneplus,一加,,audio,一加 Band,印度版
 OPBBE221,watch,oneplus,一加,,newton,一加 Nord Watch,印度版
 W301CN,watch,oneplus,一加,,,一加手表,国行版 / Cyberpunk 2077 限定版
@@ -6709,6 +6715,8 @@ PYR110,mob,oneplus,OnePlus,,lol,OnePlus Turbo 6X Pro,China
 PYB110,mob,oneplus,OnePlus,,pokemon,OnePlus 16,China
 PYF110,mob,oneplus,OnePlus,,mario,OnePlus Ace 7,China
 PMS110,mob,oneplus,OnePlus,,redalert,OnePlus Ace 7 Pro,China
+PYN110,mob,oneplus,OnePlus,,,OnePlus Turbo 7,China
+PYP110,mob,oneplus,OnePlus,,,OnePlus Turbo 7 Pro,China
 AC2001,mob,oneplus,OnePlus,,avicii,OnePlus Nord,India
 AC2003,mob,oneplus,OnePlus,,avicii,OnePlus Nord,Europe / Global
 DN2101,mob,oneplus,OnePlus,,denniz,OnePlus Nord 2,India
@@ -6769,6 +6777,9 @@ OPD2505,pad,oneplus,OnePlus,,greenland-o,OnePlus Pad Go 2,5G Global
 OPD2508,pad,oneplus,OnePlus,,himalayan-o,OnePlus Pad 2 (2025),China
 OPD2513,pad,oneplus,OnePlus,,iceland-o,OnePlus Pad 3 Pro,China
 OPD2514,pad,oneplus,OnePlus,,iceland-o,OnePlus Pad 4,Global
+OPD2607,pad,oneplus,OnePlus,,,OnePlus Pad Go 2r,Wi-Fi India
+OPD2608,pad,oneplus,OnePlus,,,OnePlus Pad Go 2r,LTE India
+OPD2621,pad,oneplus,OnePlus,,,OnePlus Pad Go 2r,Lite Edition India
 W101IN,band,oneplus,OnePlus,,audio,OnePlus Band,India
 OPBBE221,watch,oneplus,OnePlus,,newton,OnePlus Nord Watch,India
 W301CN,watch,oneplus,OnePlus,,,OnePlus Watch,China / Cyberpunk 2077 Limited Edition
