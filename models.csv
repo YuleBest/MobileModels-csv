@@ -2282,6 +2282,7 @@ MTN-AN00,mob,honor,荣耀,,,荣耀 X70 Pro Max,
 ABR-AN00,mob,honor,荣耀,,Amber,荣耀 X70i,
 BSN-AN00,mob,honor,荣耀,,Borson,荣耀 X80 Pro Max,
 LNA-AN00,mob,honor,荣耀,,Luna,荣耀 X80i,
+ODN-AN60,mob,honor,荣耀,,OdinsonP,荣耀 X90 Pro Max,
 JMM-AL00,mob,honor,荣耀,,Jimmy,荣耀 V9 Play,全网通标配版
 JMM-AL10,mob,honor,荣耀,,Jimmy,荣耀 V9 Play,全网通高配版
 JMM-TL00,mob,honor,荣耀,,Jimmy,荣耀 V9 Play,移动定制标配版
@@ -2319,11 +2320,13 @@ NLA-AN00,mob,honor,荣耀,,Nala,荣耀 Play10A,5G
 NLA-AN00,mob,honor,荣耀,,Nala,荣耀 Play11C,5G
 MRK-AN00,mob,honor,荣耀,,Mark,荣耀 Play11,5G
 LAB-AN00,mob,honor,荣耀,,Labu,荣耀 Play11T,5G
+LAB-AN00,mob,honor,荣耀,,Labu,荣耀 Play11m,5G
 LNA-AN00,mob,honor,荣耀,,Luna,荣耀 Play11 Plus,5G
 LNA-AN00,mob,honor,荣耀,,Luna,荣耀 Play11 Pro,5G
 DVD-AN00,mob,honor,荣耀,,David,荣耀 Power,
 DVD-AN80,mob,honor,荣耀,,David,荣耀 Power,卫星版
 SER-AN00,mob,honor,荣耀,,Saber,荣耀 Power2,
+KRP-AN00,mob,honor,荣耀,,Krupp,荣耀 Power3,
 EDI-AL10,mob,honor,荣耀,,Edison,荣耀 Note8,全网通版
 EDI-DL00,mob,honor,荣耀,,Edison,荣耀 Note8,移动/联通版
 RVL-AL09,mob,honor,荣耀,,Ravel,荣耀 Note10,
@@ -2401,11 +2404,13 @@ NIC-AN00,mob,honor,荣耀,,Nick,荣耀畅玩 60m,5G
 NLA-AN00,mob,honor,荣耀,,Nala,荣耀畅玩 60A,5G
 NLA-AN00,mob,honor,荣耀,,Nala,荣耀畅玩 80,5G
 NLA-AN00,mob,honor,荣耀,,Nala,荣耀畅玩 80m,5G
+NLA-AN00,mob,honor,荣耀,,Nala,荣耀畅玩 80A,5G
 ALT-AN00,mob,honor,荣耀,,Alita,荣耀畅玩 60 Plus,5G
 LOG-AN00,mob,honor,荣耀,,Logan,荣耀畅玩 70 Plus,5G
 LOG-AN00,mob,honor,荣耀,,Logan,荣耀畅玩 70m Plus,5G
 NLA-AL00,mob,honor,荣耀,,Nala,荣耀畅玩 70C,
 LAB-AN00,mob,honor,荣耀,,Labu,荣耀畅玩 80 Plus,5G
+LAB-AN00,mob,honor,荣耀,,Labu,荣耀畅玩 80A Plus,5G
 LOG-AN10,mob,honor,荣耀,,Logan,荣耀畅玩 80 Pro,5G
 MRK-AN00,mob,honor,荣耀,,Mark,荣耀畅玩 90 Pro,
 S8-701w,pad,honor,荣耀,,,荣耀平板,Wi-Fi 版
@@ -2456,7 +2461,7 @@ MLA-W09,pad,honor,荣耀,,Mulan,荣耀 MagicPad 4,12.1 英寸 Wi-Fi 版
 ROL-W60,pad,honor,荣耀,,Rowling,荣耀平板 GT,11.5 英寸 Wi-Fi 版
 ROD2-W69,pad,honor,荣耀,,Rolland2,荣耀平板 GT Pro,12.3 英寸 Wi-Fi 版
 CHG-W60,pad,honor,荣耀,,Changle,荣耀平板 GT2 Pro,12.5 英寸 Wi-Fi 版
-HES-W00,pad,honor,荣耀,,Hesse,荣耀 WIN 平板,
+HES-W00,pad,honor,荣耀,,Hesse,荣耀 WIN 平板,8.4 英寸 Wi-Fi 版
 7D-501u,pad,honor,荣耀,,,荣耀 X1,3G 版
 7D-503L,pad,honor,荣耀,,,荣耀 X1,4G 版
 7D-503LT,pad,honor,荣耀,,,荣耀 X1,移动 4G 版
@@ -2487,6 +2492,7 @@ ELE2-W19,pad,honor,荣耀,,Eileen2,荣耀平板 X10 Pro,柔光版 11.5 英寸 Wi
 YAG-W09,pad,honor,荣耀,,Yaoming,荣耀平板 X10 Pro Max,13 英寸 Wi-Fi 版
 YAG-W19,pad,honor,荣耀,,Yaoming,荣耀平板 X10 Pro Max,柔光版 13 英寸 Wi-Fi 版
 ONL-W09,pad,honor,荣耀,,Oneal,荣耀平板 X10 Mini,9.7 英寸 Wi-Fi 版
+HLN-W00,pad,honor,荣耀,,Helen,荣耀平板 X10 Note,7.5 英寸 Wi-Fi 版
 HLN-AN00,pad,honor,荣耀,,Helen,荣耀平板 X10 Note,7.5 英寸 5G 版
 ELE2-W19,pad,honor,荣耀,,Eileen2,荣耀护眼学习机 火火兔版,11.5 英寸 Wi-Fi 版
 HDN-W09,pad,honor,荣耀,,Haydn,荣耀 Waterplay,10.1 英寸 Wi-Fi 版
@@ -2547,6 +2553,7 @@ GLO-G561,pad,honor,荣耀,,GalileoG,荣耀 MagicBook 14 2023,i5 (16GB+1TB)
 GLO-G52,pad,honor,荣耀,,GalileoG,荣耀 MagicBook 14 2023,i5 (32GB+1TB)
 GLO-G561,pad,honor,荣耀,,GalileoG,荣耀 MagicBook 14 Pro 2023,i5 (16GB+1TB)
 BCC-N,pad,honor,荣耀,,,荣耀 MagicBook 14 2026,
+BCC-N,pad,honor,荣耀,,,荣耀 MagicBook 14 2027,
 Boh-WAH9HN,pad,honor,荣耀,,BohrB,荣耀 MagicBook 15,i5
 Boh-WAH9HNP,pad,honor,荣耀,,BohrB,荣耀 MagicBook 15,i5 (16GB+512GB)
 Boh-WAE9HN,pad,honor,荣耀,,BohrB,荣耀 MagicBook 15,i7
@@ -2569,6 +2576,7 @@ HYM-W56,pad,honor,荣耀,,HalleyM,荣耀 MagicBook 16 2021,R5
 HYM-W76,pad,honor,荣耀,,HalleyM,荣耀 MagicBook 16 2021,R7
 HYM-W76,pad,honor,荣耀,,HalleyM,荣耀 MagicBook 16 Pro 2021,R7
 JGC-N,pad,honor,荣耀,,,荣耀 MagicBook 16 2026,
+JGC-N,pad,honor,荣耀,,,荣耀 MagicBook 16 2027,
 FMB-P,pad,honor,荣耀,,,荣耀 MagicBook Pro 14 2025,
 FMB-PM,pad,honor,荣耀,,,荣耀 MagicBook Pro 14 2025,极客版
 ZQC-P,pad,honor,荣耀,,,荣耀 MagicBook Pro 14 2026,
@@ -2621,6 +2629,7 @@ FRG-X,pad,honor,荣耀,,FermiG,荣耀笔记本 X14 2026,
 LVD-X,pad,honor,荣耀,,,荣耀笔记本 X14 2026 战斗版,
 LVD-X,pad,honor,荣耀,,,荣耀笔记本 X14 Plus 2026 战斗版,
 GDH-X,pad,honor,荣耀,,GodelH,荣耀笔记本 X14 锐龙版 2026,
+GDH-X,pad,honor,荣耀,,GodelH,荣耀笔记本 X14 锐龙版 2027,
 FMI-76,pad,honor,荣耀,,FermiI,荣耀笔记本 X14 Plus 2024,R7 (16GB+512GB)
 FMI-721,pad,honor,荣耀,,FermiI,荣耀笔记本 X14 Plus 2024,R7 (32GB+1TB)
 FRB-X,pad,honor,荣耀,,FermiB,荣耀笔记本 X14 Plus 2025,
@@ -2900,6 +2909,7 @@ BKQ-N49,mob,honor,HONOR,,Birkin,HONOR Magic8 Pro,
 MTN-NX1M,mob,honor,HONOR,,,HONOR Magic8 Lite,
 MTN-NX3,mob,honor,HONOR,,,HONOR Magic8 Lite,
 WKL-N59,mob,honor,HONOR,,Twinkle,HONOR Magic9 Pro Max,
+ODN-NX1M,mob,honor,HONOR,,Odinson,HONOR Magic9 Lite,
 BSN-NX1M,mob,honor,HONOR,,,HONOR Magic9 Lite+,
 BSN-NX3,mob,honor,HONOR,,,HONOR Magic9 Lite+,
 VNA-LX2,mob,honor,HONOR,,Vanessa,HONOR X5,
@@ -2967,6 +2977,7 @@ LAB-LX3,mob,honor,HONOR,,Labu,HONOR X7e,
 MRK-LX1,mob,honor,HONOR,,Mark,HONOR X7e Plus,
 MRK-LX2,mob,honor,HONOR,,Mark,HONOR X7e Plus,
 MRK-NX1,mob,honor,HONOR,,Mark,HONOR X7e Plus 5G,
+MEY-LX2,mob,honor,HONOR,,,HONOR X7f s,
 TFY-LX1,mob,honor,HONOR,,Tiffany,HONOR X8,
 TFY-LX2,mob,honor,HONOR,,Tiffany,HONOR X8,
 TFY-LX3,mob,honor,HONOR,,Tiffany,HONOR X8,
@@ -2997,6 +3008,7 @@ BRC-NX1,mob,honor,HONOR,,Bruce,HONOR X9c Smart,
 MTN-NX1,mob,honor,HONOR,,,HONOR X9d,
 MTN-NX1,mob,honor,HONOR,,,HONOR X9e s,
 MTN-NX3,mob,honor,HONOR,,,HONOR X9e s,
+ODN-NX1,mob,honor,HONOR,,Odinson,HONOR X9e,
 BSN-NX1,mob,honor,HONOR,,Borson,HONOR X9e Pro,
 MTN-NX1,mob,honor,HONOR,,,HONOR Turbo,
 GFY-LX3,mob,honor,HONOR,,Goofy,HONOR Play9A,
@@ -3009,6 +3021,9 @@ MLD-LX2,mob,honor,HONOR,,Melody,HONOR Play20A,
 MLD-LX3,mob,honor,HONOR,,Melody,HONOR Play20A,
 MEL-LX2,mob,honor,HONOR,,Melody,HONOR Play20C,
 MEL-LX3,mob,honor,HONOR,,Melody,HONOR Play20C,
+BLK-L03,mob,honor,HONOR,,,HONOR CHOICE T10,
+BLK-L09,mob,honor,HONOR,,,HONOR CHOICE T10,
+GAS-L09,mob,honor,HONOR,,,HONOR CHOICE T20,
 HEY-W09,pad,honor,HONOR,,Hendry,HONOR Pad 8,
 HEY2-W09,pad,honor,HONOR,,Hendry2,HONOR Pad 9,Wi-Fi
 HEY2-N09,pad,honor,HONOR,,Hendry2,HONOR Pad 9,5G
@@ -3040,6 +3055,7 @@ ELN2-L23,pad,honor,HONOR,,Eileen2,HONOR Pad X9a,LTE
 ELN2-L29,pad,honor,HONOR,,Eileen2,HONOR Pad X9a,LTE
 YAG-W09,pad,honor,HONOR,,Yaoming,HONOR Pad X9b Max,Wi-Fi
 YAG-W19,pad,honor,HONOR,,Yaoming,HONOR Pad X9b Max,Paperlike Edition Wi-Fi
+KM-TC02,pad,honor,HONOR,,,HONOR CHOICE Pad 3,
 HUAWEI MT1-T00,mob,huawei,华为,,,华为 Ascend Mate,移动版
 HUAWEI MT1-U06,mob,huawei,华为,,,华为 Ascend Mate,联通版
 HUAWEI MT2-U071,mob,huawei,华为,,,华为 Ascend Mate 2,联通 3G 版
@@ -7217,6 +7233,10 @@ CPH2863,mob,oppo,OPPO,,,OPPO Reno16 Pro,5G
 CPH2859,mob,oppo,OPPO,,,OPPO Reno16 F,5G
 CPH2859,mob,oppo,OPPO,,,OPPO Reno16 FS,5G
 CPH2859,mob,oppo,OPPO,,,OPPO Reno16c,5G
+CPH2967,mob,oppo,OPPO,,,OPPO Reno16 F,5G Indonesia
+CPH2975,mob,oppo,OPPO,,,OPPO Reno17,5G
+CPH3013,mob,oppo,OPPO,,,OPPO Reno17 F,5G
+CPH3013,mob,oppo,OPPO,,,OPPO Reno17c,5G
 CPH1819,mob,oppo,OPPO,,,OPPO F7,
 CPH1821,mob,oppo,OPPO,,,OPPO F7,
 CPH1859,mob,oppo,OPPO,,,OPPO F7 Youth,
@@ -9812,6 +9832,8 @@ V2561A,mob,vivo,vivo,,PD2561,Y600 Pro,
 V2561A,mob,vivo,vivo,,PD2561,Y600s Pro,
 V2553A,mob,vivo,vivo,,PD2553,Y600 Turbo,
 V2553A,mob,vivo,vivo,,PD2553,Y600k Turbo,
+V2574A,mob,vivo,vivo,,PD2574,Y700 Pro 轻享版,
+V2631A,mob,vivo,vivo,,PD2631,Y700 Pro Max,
 V2115A,mob,vivo,vivo,,PD2115,T1,
 V2123A,mob,vivo,vivo,,PD2123,T1x,
 V2199GA,mob,vivo,vivo,,PD2199,T2,
@@ -9947,6 +9969,8 @@ PA2535,pad,vivo,vivo,,DPD2345,Pad5e,
 PA2535,pad,vivo,vivo,,DPD2345,Pad5c,
 PA2511,pad,vivo,vivo,,DPD2424,Pad SE,
 PA2511,pad,vivo,vivo,,DPD2424,Pad SE 2s,
+PA2612,pad,vivo,vivo,,DPD2644,Pad SE 2,
+PA2653,pad,vivo,vivo,,DPD2628,Pad6,
 PA2671,pad,vivo,vivo,,DPD2540,Pad6 Pro,
 iPA2375,pad,vivo,vivo,,DPD2307,iQOO Pad,
 iPA2451,pad,vivo,vivo,,DPD2305,iQOO Pad Air,
@@ -9972,6 +9996,7 @@ WA2536A,watch,vivo,vivo,,,WATCH GT 2,蓝牙版
 WA2536B,watch,vivo,vivo,,,WATCH GT 2,eSIM 版
 WA2656A,watch,vivo,vivo,,,WATCH 6,蓝牙版
 WA2656B,watch,vivo,vivo,,,WATCH 6,eSIM 版
+WA2634C,watch,vivo,vivo,,,WATCH GT 2 元气版,
 iWA2356A,watch,vivo,vivo,,,iQOO WATCH,eSIM 版
 iWA2356C,watch,vivo,vivo,,,iQOO WATCH,蓝牙版
 iWA2456A,watch,vivo,vivo,,,iQOO WATCH GT,eSIM 版
@@ -10015,6 +10040,7 @@ V2542,mob,vivo,vivo,,PD2527F,X300 FE,
 V2633,mob,vivo,vivo,,PD2527F,X300 FE,
 V2562,mob,vivo,vivo,,PD2547F,X300 Ultra,
 V2559,mob,vivo,vivo,,PD2545F,X Fold6,
+V2619,mob,vivo,vivo,,PD2609F,X500,
 V2656,mob,vivo,vivo,,PD2620F,X500 E,
 V2621,mob,vivo,vivo,,PD2608F,X500 Pro,
 V2622,mob,vivo,vivo,,PD2608F,X500 Pro,
@@ -10102,13 +10128,14 @@ V2615,mob,vivo,vivo,,PD2512F,V70 Lite 5G,
 V2637,mob,vivo,vivo,,PD2512F,V70 Lite 5G,
 V2648,mob,vivo,vivo,,PD2620F,V80,
 V2649,mob,vivo,vivo,,PD2620F,V80,
-V2624,mob,vivo,vivo,,,V80 FE,
+V2624,mob,vivo,vivo,,PD2574F,V80 FE,
 V2576,mob,vivo,vivo,,PD2575F,V80 Lite 5G,
 V2643,mob,vivo,vivo,,PD2575F,V80 Lite 5G,
 V2644,mob,vivo,vivo,,PD2575F,V80 Lite 5G,
 V2675,mob,vivo,vivo,,PD2575F,V80 Lite 5G,
 V2626,mob,vivo,vivo,,PD2607F,V80 Lite 5G,
 V2655,mob,vivo,vivo,,PD2607F,V80 Lite 5G,
+V2673,mob,vivo,vivo,,PD2607F,V80 Lite 5G,
 vivo 1907,mob,vivo,vivo,,PD1913F,S1,
 V1937,mob,vivo,vivo,,PD1982F,S1 Prime,
 vivo 1920,mob,vivo,vivo,,PD1945F,S1 Pro,
@@ -10288,9 +10315,9 @@ V2533,mob,vivo,vivo,,PD2511F,Y31e 5G,
 V2614,mob,vivo,vivo,,PD2511F,Y31s 5G,
 V2571,mob,vivo,vivo,,PD2531F,Y31t 5G,
 V2574,mob,vivo,vivo,,PD2531F,Y31t 5G,
-V2638,mob,vivo,vivo,,,Y32,
-V2641,mob,vivo,vivo,,,Y32,
-V2642,mob,vivo,vivo,,,Y32,
+V2638,mob,vivo,vivo,,PD2614F,Y32,
+V2641,mob,vivo,vivo,,PD2614F,Y32,
+V2642,mob,vivo,vivo,,PD2614F,Y32,
 V2639,mob,vivo,vivo,,PD2617F,Y32 5G,
 V2057,mob,vivo,vivo,,PD2103F,Y33,
 V2109-EG,mob,vivo,vivo,,PD2142F,Y33A,
@@ -10362,7 +10389,7 @@ I2220,mob,vivo,vivo,,PD2307F,iQOO 12,
 I2401,mob,vivo,vivo,,PD2408F,iQOO 13,
 I2501,mob,vivo,vivo,,PD2505F,iQOO 15,
 I2508,mob,vivo,vivo,,PD2536F,iQOO 15R,
-I2606,mob,vivo,vivo,,,iQOO 16s,
+I2606,mob,vivo,vivo,,PD2626F,iQOO 16s,
 I2202,mob,vivo,vivo,,PD2199F,iQOO Neo6,
 I2214,mob,vivo,vivo,,PD2238F,iQOO Neo7,
 I2217,mob,vivo,vivo,,PD2232F,iQOO Neo7 Pro,
@@ -10406,7 +10433,7 @@ V2427,mob,vivo,vivo,,PD2437F,JOVI V50,
 V2440,mob,vivo,vivo,,PD2447F,JOVI V50 Lite 5G,
 J2507,mob,vivo,vivo,,PD2529F,JOVI V70 5G,
 J2607,mob,vivo,vivo,,PD2620F,JOVI V80,
-J2612,mob,vivo,vivo,,,JOVI V80 FE,
+J2612,mob,vivo,vivo,,PD2574F,JOVI V80 FE,
 J2502,mob,vivo,vivo,,PD2512F,JOVI T1 5G,
 V2425,mob,vivo,vivo,,PD2420F,JOVI Y19s,
 V2454,mob,vivo,vivo,,PD2420F,JOVI Y19s,
@@ -10418,7 +10445,8 @@ V2445,mob,vivo,vivo,,PD2446F,JOVI Y29,
 V2459,mob,vivo,vivo,,PD2443F,JOVI Y29s 5G,
 J2506,mob,vivo,vivo,,PD2533HF,JOVI Y31,
 V2444,mob,vivo,vivo,,PD2444F,JOVI Y39 5G,
-J2608,mob,vivo,vivo,,,JOVI Y600 Pro 5G,V600 Pro 5G
+J2608,mob,vivo,vivo,,PD2607F,JOVI Y600 Pro 5G,V600 Pro 5G
+VP2601,pad,vivo,vivo,,DPD2644,Pad FE,
 XMSH01HM,band,xiaomi,小米,,,小米手环,
 XMSH02HM,band,xiaomi,小米,,,小米手环,光感版
 XMSH03HM,band,xiaomi,小米,,,小米手环,光感版
@@ -10535,6 +10563,7 @@ M2503E1,watch,xiaomi,小米,O74,,Xiaomi 开放式耳机 Pro,
 GCDEJ01LS,watch,xiaomi,小米,,,Xiaomi 骨传导耳机,
 M2447E1,watch,xiaomi,小米,O73,,Xiaomi 骨传导耳机 2,
 M2529E1,watch,xiaomi,小米,Q74U,,Xiaomi 耳夹式耳机,
+M2529E1,watch,xiaomi,小米,Q74U,,Xiaomi Clip,
 TWSEJ01ZM,watch,xiaomi,小米,K76,,Redmi AirDots 3 Pro,
 M2104E1,watch,xiaomi,小米,K77,,Redmi Buds 3,
 M2110E1,watch,xiaomi,小米,K79,,Redmi Buds 3 青春版,
